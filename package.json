@@ -31,7 +31,7 @@
     "del": "^2.2.0",
     "eslint": "^2.2.0",
     "eslint-plugin-mocha": "^2.0.0",
-    "gulp": "^3.9.0",
+    "gulp": "^5.0.1",
     "gulp-eslint": "^2.0.0",
     "gulp-istanbul-sp": "^0.10.1-beta",
     "gulp-load-plugins": "^1.0.0",
